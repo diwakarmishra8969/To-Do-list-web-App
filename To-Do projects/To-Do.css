@@ -1,0 +1,84 @@
+  * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            display: flex;
+            /* align-items: center; */
+            justify-content: center;
+            background-color: #f4f4f9;
+            /* height: 50vh; */
+            /* min-height: 100vh; */
+            padding: 40px 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 20px;
+            width: 350px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #3d3d3d;
+        }
+
+        .box {
+            display: flex;
+            margin-bottom: 20px;
+        }
+
+        .box input {
+            padding: 10px;
+            border-radius: 20px 0 0 20px;
+            border: 1px solid #eae9e9;
+            outline: none;
+        }
+
+        .box button {
+            padding: 10px 20px;
+            border-radius: 0 20px 20px 0;
+            color: white;
+            background-color: #4caf50;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .box button:hover {
+            background-color: #026d05;
+        }
+
+        ul {
+            list-style: none;
+            /* padding: 0; */
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        ul li {
+            justify-content: space-between;
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        ul li button {
+            background-color: red;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px 20px 20px 20px;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        ul li button:hover {
+            background-color: darkred;
+        }
